@@ -1,0 +1,68 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="description" content="Home page of Dundalk Code Club, learn t code for free in a fun enviroment. " >
+    <meta name="keywords" content="Scratch, Python, Web, HTML, CSS, JavaScript, Youthn Free, coding" >
+    <meta name="author" content="Daniel Al-Dzhazzar" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="stylesheet" href="css/output.css">
+    <script src="js/script.js" defer></script>
+    <title>Dundalk Code Club</title>
+  </head>
+  <body>
+    <div id="wrapper">
+      <header>
+        <button id="hamburger-button" class="text-3xl md:hidden focus:outline-none float-right cursor-pointer">&#9776;</button>
+        <div id="logo">
+          <img src="images/code_club_logo.jpg" alt="Code Club Logo">
+          <nav class="hidden md:block space-x-8 text-x1" aria-label="main">
+            <a href="index.html" class="button">Home</a>
+            <a href="html/Scratch.html" class="button">Scratch</a>
+            <a href="html/Python.html" class="button">Python</a>
+            <a href="html/Web.html" class="button">Web</a>
+          </nav>
+        </div>
+        <section id="mobile-menu" class="fixed inset-0 bg-green-500 text-5xl  flex-col justify-center items-center z-50 origin-top hidden">
+          <button class="text-8xl self-end px-6 pt-20"> &times; </button>
+          <nav class="flex flex-col min-h-screen items-center py-8" aria-label="mobile">
+            <a href="index.html" class="w-full text-center py-6 hover:opacity-90 mt-5">Home</a>
+            <a href="html/Scratch.html" class="w-full text-center py-6 hover:opacity-90 mt-5">Scratch</a>
+            <a href="html/Python.html" class="w-full text-center py-6 hover:opacity-90 mt-5">Python</a>
+            <a href="html/Web.html" class="w-full text-center py-6 hover:opacity-90 mt-5">Web</a>
+          </nav>
+        </section>
+      </header>
+      <article>
+        <header id="article-header">
+          <h1 class="text-4xl font-bold">Learn to code with Code Club</h1>
+          <p>
+            Our projects have step-by-step instructions to teach you how to create games, animations, and much more. Choose from hundreds of options, in up to 30 languages.
+          </p>
+        </header>
+        <div class="sections-container">
+          <section id="first">
+            <img src="images/scratch.png" alt="Scratch" class="section-image">
+            <h2>Scratch</h2>
+            <p>Create animations, apps, and educational stories by adding code, images, and sounds.</p>
+            <a href="html/Scratch.html" class="button">Explore Scratch Projects</a>
+          </section>
+          <section id="second">
+            <img src="images/python.png" alt="Python">
+            <h2>Python</h2>
+            <p>Make digital art, games, and new web applications while learning one of the world's most popular programming languages.</p>
+            <a href="html/Python.html" class="button">Explore Python Projects</a>
+          </section>
+          <section id="third">
+            <img src="images/web.png" alt="Web Design">
+            <h2>Web design</h2>
+            <p>Build websites and apps by learning HTML, CSS, and JavaScript.</p>
+            <a href="html/Web.html" class="button">Explore Web Projects</a>
+          </section>
+        </div>
+      </article>
+      <footer>
+        <p>Made by Daniel Al-Dzhazzar</p>
+      </footer>
+    </div>
+  </body>
+</html>
